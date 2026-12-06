@@ -347,3 +347,27 @@ xattr -dr com.apple.quarantine "/Applications/JavaScript Leerlijn.app"
 The app should now run without any issues.
 
 
+# Release v4.0.0
+Release created at Sun Dec  6 22:18:55 UTC 2026
+
+
+## Release notes:
+- Updated the Frontend code to Base UI
+- Added a section about useEffectEvent to the last frontend lecture. 
+- Moved all the backend code to Base UI 
+- Updated every example to be compatible with pnpm 11/12
+- Moved the mobile code to Expo UI
+- Moved to the hook based code for gestures in the mobile course
+- Moved all code to Biome
+- Moved the mobile code that used tabs to native tabs
+- Replaced the old hook based API with the new composition API for headers in the mobile apps. 
+- Various other small fixes
+## Notes on the macOS release
+MacOS builds are not signed since this required a paid certificate and these builds are only released as a favor to the students.
+Assuming that the app is installed in /Applications (the default location), the quarantine can be removed from the app using the following command.
+```zsh
+xattr -dr com.apple.quarantine "/Applications/JavaScript Leerlijn.app"
+```
+The app should now run without any issues.
+
+
